@@ -15,7 +15,7 @@ follows the same format:
 
 ## Progress
 
-- [x] 01 — Window functions (1.1–1.4 done, 1.5 in progress)
+- [x] 01 — Window functions (all done: 1.1-1.5)
 - [ ] 02 — Subqueries & CTEs
 - [ ] 03 — Self-joins & hierarchies
 - [ ] 04 — Multi-table joins with aggregation
