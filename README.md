@@ -17,7 +17,7 @@ follows the same format:
 
 - [x] 01 — Window functions (all done: 1.1-1.5)
 - [x] 02 — Subqueries & CTEs (all done: 2.1-2.5)
-- [ ] 03 — Self-joins & hierarchies
+- [x] 03 — Self-joins & hierarchies (all done: 3.1-3.4)
 - [ ] 04 — Multi-table joins with aggregation
 - [ ] 05 — Date/time analysis
 - [ ] 06 — CASE statements / pivoting
